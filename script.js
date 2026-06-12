@@ -79,13 +79,13 @@ const articlesContent = {
         ` 
     },
     6: { 
-        title: "ALARM24: Silny wiatr zerwał dach z budynku w powiecie łubartowskim", 
+        title: "ALARM24: Silny wiatr zerwał dach z budynku w powiecie lubartowskim", 
         author: "Anna Nowak", date: "11.06.2026, 21:10", category: "ALARM24", 
         image: "images/zerwany-dach.jpg" , 
         lead: "Strażacy w całym regionie mają pełne ręce roboty. Przez województwo lubelskie przechodzi potężny front burzowy.", 
         content: `
             <h2>Skutki nawałnicy w regionie</h2>
-            <p>Większość interwencji dotyczy powalonych drzew blokujących lokalne drogi oraz zerwanych linii energetycznych. W samym Łubartowie i okolicach bez prądu pozostaje obecnie kilkaset gospodarstw domowych. Sytuacja pogodowa wciąż jest niestabilna.</p>
+            <p>Większość interwencji dotyczy powalonych drzew blokujących lokalne drogi oraz zerwanych linii energetycznych. W samym Lubartowie i okolicach bez prądu pozostaje obecnie kilkaset gospodarstw domowych. Sytuacja pogodowa wciąż jest niestabilna.</p>
             <h3>Najpoważniejsze uszkodzenia</h3>
             <p>Około godziny 20:30 wiatr całkowicie zerwał poszycie z budynku gospodarczego pod Firlejem. Drewniane belki uszkodziły zaparkowany w pobliżu samochód oraz zablokowały drogę dojazdową do posesji.</p>
             <h2>Ostrzeżenia IMGW pozostają w mocy</h2>
