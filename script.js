@@ -3,7 +3,7 @@ const articlesContent = {
     1: { 
         title: "Wielki remont skrzyżowania w centrum Lublina. Korki sparaliżują miasto?", 
         author: "Tomasz Kowalski", date: "12.06.2026, 14:30", category: "Lublin", 
-        image: "images/remont-lublin.jpg", 
+        image: "images/remont-Lublin.jpg", 
         lead: "Od najbliższego poniedziałku rusza długo wyczekiwana przebudowa jednego z kluczowych węzłów komunikacyjnych w mieście. Urzędnicy apelują o omijanie centrum.", 
         content: `
             <h2>Harmonogram prac i zamknięcia ulic</h2>
